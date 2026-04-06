@@ -1,3 +1,15 @@
+# ⚡ Parameter Golf - The Specialist Strategy
+
+## 🎯 Architecture & Objectives
+This repository contains "The Specialist" variant for the OpenAI Parameter Golf Challenge. Our primary goal here is to optimize strictly for the **FineWeb validation set BPB** (Bits Per Byte) within the extreme 16 MB limit. 
+
+### 🛠️ Key Technical Implementations
+1. **Advanced Quantization (Sub-1-bit):** Exploring Ternary weights (-1, 0, 1) and BitNet paradigms to squeeze the highest possible parameter count into the 16MB file limit. 
+2. **Per-Row MSE / Gradient Hacking:** We will utilize per-row Mean Squared Error (MSE) search during the quantization phase to ensure the lowest calibration loss penalty.
+3. **Hyper-Efficiency Optimization:** Exploring Newton-style optimizers like **Muon** instead of AdamW to descend the loss valley dramatically faster and converge within the hard 10-minute training cap.
+
+Our goal is not inference speed, but rather crossing the ultimate BPB threshold using brute-force precision tricks.
+
 <img width="3840" height="1280" alt="1920x640-discord" src="https://github.com/user-attachments/assets/90607b26-171f-476a-90ae-69b9dbb7cb30" />
 
 <br>
